@@ -11,9 +11,4 @@ cask "nextroom" do
   depends_on macos: :monterey
 
   app "NextRoom.app"
-
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/NextRoom.app"]
-  end
 end
