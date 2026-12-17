@@ -18,9 +18,4 @@ cask "pullbell" do
   depends_on macos: :monterey
 
   app "Pullbell.app"
-
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/Pullbell.app"]
-  end
 end
